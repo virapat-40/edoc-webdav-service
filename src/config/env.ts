@@ -1,0 +1,16 @@
+export const env = {
+  PORT: process.env.WEBDAV_PORT ? parseInt(process.env.WEBDAV_PORT, 10) : 8080,
+  WEBDAV_USERNAME: process.env.WEBDAV_USERNAME || "",
+  WEBDAV_PASSWORD: process.env.WEBDAV_PASSWORD || "",
+  MINIO_ENDPOINT: process.env.MINIO_ENDPOINT || "",
+  MINIO_PORT: process.env.MINIO_PORT ? parseInt(process.env.MINIO_PORT, 10) : 9000,
+  MINIO_ACCESS_KEY: process.env.MINIO_ACCESS_KEY || "",
+  MINIO_SECRET_KEY: process.env.MINIO_SECRET_KEY || "",
+  MINIO_BUCKET: process.env.MINIO_BUCKET || "files",
+  RABBITMQ_URL: process.env.RABBITMQ_URL || "",
+  RABBITMQ_QUEUE: process.env.RABBITMQ_QUEUE || "minio.ocr.events",
+  JWT_SECRET: process.env.JWT_SECRET || "secret",
+  SYSTEM_TENANT_ID: process.env.SYSTEM_TENANT_ID || "",
+  SYSTEM_ORG_ID: process.env.SYSTEM_ORG_ID || "",
+  SYSTEM_USER_ID: process.env.SYSTEM_USER_ID || "",
+};

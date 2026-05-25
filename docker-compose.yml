@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: edoc-webdav-service:main
+    container_name: edoc-webdav-service
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    networks:
+      - edoc_net_prod
+      - edoc_infra_net_prod
+
+networks:
+  edoc_net_prod:
+    external: true
+  edoc_infra_net_prod:
+    external: true
